@@ -1,48 +1,48 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Movie Discovery App</title>
+    <title>Ứng Dụng Khám Phá Phim</title>
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
     <div class="page">
       <header class="header">
         <div class="brand">
-          <span class="brand-mark">MD</span>
+          <span class="brand-mark">KPP</span>
           <div>
-            <h1>Movie Discovery</h1>
-            <p>Find your next watch fast.</p>
+            <h1>Khám Phá Phim</h1>
+            <p>Tìm phim tiếp theo của bạn nhanh chóng.</p>
           </div>
         </div>
         <div class="theme-toggle">
-          <span>Light</span>
+          <span>Sáng</span>
           <label class="switch">
             <input id="theme-toggle" type="checkbox" />
             <span class="slider"></span>
           </label>
-          <span>Dark</span>
+          <span>Tối</span>
         </div>
       </header>
 
       <main class="app">
         <aside class="sidebar">
           <section class="panel">
-            <h2>Search</h2>
-            <input id="search-input" type="text" placeholder="Type a movie name" />
+            <h2>Tìm Kiếm</h2>
+            <input id="search-input" type="text" placeholder="Nhập tên phim" />
           </section>
 
           <section class="panel">
-            <h2>Genres</h2>
+            <h2>Thể Loại</h2>
             <div id="genre-list" class="genre-list"></div>
           </section>
 
           <section class="panel">
-            <h2>Previous Assignment</h2>
+            <h2>Bài Tập Trước</h2>
             <a class="previous-link" href="images/Screenshot%202026-02-09%20202001.png" target="_blank" rel="noopener">
-              <img src="images/Screenshot%202026-02-09%20202001.png" alt="Assignment 30 result" />
-              <span>Assignment 30 result</span>
+              <img src="images/Screenshot%202026-02-09%20202001.png" alt="Kết quả bài tập 30" />
+              <span>Kết quả bài tập 30</span>
             </a>
           </section>
         </aside>
@@ -50,13 +50,13 @@
         <section class="content">
           <div class="content-head">
             <div>
-              <h2>Movies</h2>
-              <p id="results-count">0 titles</p>
+              <h2>Phim</h2>
+              <p id="results-count">0 phim</p>
             </div>
           </div>
           <div id="movie-grid" class="movie-grid"></div>
           <div id="empty-state" class="empty-state" hidden>
-            <p>No movies match your filters.</p>
+            <p>Không có phim nào phù hợp với bộ lọc của bạn.</p>
           </div>
         </section>
       </main>
@@ -64,24 +64,24 @@
 
     <div id="movie-modal" class="modal" aria-hidden="true">
       <div class="modal-card" role="dialog" aria-modal="true">
-        <button id="modal-close" class="modal-close" aria-label="Close">&times;</button>
+        <button id="modal-close" class="modal-close" aria-label="Đóng">&times;</button>
         <div class="modal-media">
-          <img id="modal-poster" src="" alt="Movie poster" />
+          <img id="modal-poster" src="" alt="Poster phim" />
         </div>
         <div class="modal-body">
           <div class="modal-title">
-            <h3 id="modal-name">Movie Title</h3>
+            <h3 id="modal-name">Tên Phim</h3>
             <span id="modal-year">2024</span>
           </div>
           <p id="modal-genres" class="modal-genres"></p>
           <p id="modal-description"></p>
           <div class="modal-meta">
             <div>
-              <h4>Director</h4>
+              <h4>Đạo Diễn</h4>
               <p id="modal-director"></p>
             </div>
             <div>
-              <h4>Cast</h4>
+              <h4>Diễn Viên</h4>
               <p id="modal-cast"></p>
             </div>
           </div>

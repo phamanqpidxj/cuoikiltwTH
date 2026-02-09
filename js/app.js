@@ -151,12 +151,12 @@ function renderMovies(list) {
 
   if (!list.length) {
     emptyState.hidden = false;
-    resultsCount.textContent = "0 titles";
+    resultsCount.textContent = "0 phim";
     return;
   }
 
   emptyState.hidden = true;
-  resultsCount.textContent = `${list.length} titles`;
+  resultsCount.textContent = `${list.length} phim`;
 
   list.forEach((movie, index) => {
     const card = document.createElement("article");
