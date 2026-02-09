@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#fef3c7" />
+  <rect x="40" y="40" width="720" height="370" rx="24" fill="#fff" stroke="#f59e0b" stroke-width="3" stroke-dasharray="8 10" />
+  <text x="80" y="210" fill="#92400e" font-family="Arial, sans-serif" font-size="28" font-weight="700">Replace with your assignment 30 image</text>
+  <text x="80" y="250" fill="#b45309" font-family="Arial, sans-serif" font-size="18">images/previous-assignment-placeholder.svg</text>
+</svg>
